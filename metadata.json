@@ -1,0 +1,6 @@
+{
+  "name": "מטע האבוקדו — סביבה צילומית תלת-ממדית",
+  "description": "סביבה תלת-ממדית פוטו-ריאליסטית אינטראקטיבית של מטע אבוקדו עם פטריות בר הגדלות בחיפוי העלים הלח, תאורה טבעית, עומק שדה ושליטת מצלמה.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
